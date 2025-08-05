@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="result"></div>
+     <script>
+        
+        
+        function calculateDiscount(price,customerType, isHoliday){
+            let price = parseFloat(prompt("Enter the original price of the product:"));
+            let discountPercent = parseFloat(prompt("Enter the discount percentage:"));
+            if(price < 5000){
+                console.log("Sorry we will not give any discount");
+            }
+             if(price >=5000){
+               let discountAmount = price * (5 / 100);
+               let finalPrice = price - discountAmount;
+               console.log("You will get a discount of 5% for bieng our regular customer" + finalPrice);
+
+            }
+            if(price >=5000){
+                let discountAmount = price * (10 / 100);
+               let finalPrice = price - discountAmount;
+               console.log("You will get a discount of 10% for bieng our member customer" + finalPrice);
+
+            }
+            if(price >=5000){
+                let discountAmount = price * (20 / 100);
+               let finalPrice = price - discountAmount;
+               console.log("You will get a discount of 20% for bieng our VIP customer" + finalPrice);
+
+            }
+            if(isHoliday == true){
+                 let discountAmount = price * (5 / 100);
+               let finalPrice = price - discountAmount;
+               console.log("You will get a discount of 5% for holiday" + finalPrice);
+
+            }
+
+        }
+        console.log(calculateDiscount(6000,vip, true));
+    </script>
+    
+</body>
+</html>
